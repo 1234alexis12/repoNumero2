@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario de Contacto</title>
+    </head>
+    <body>
+        <h1>Formulario</h1>
+        <form method="post" action="S2EstructuraBasica.html" >
+            Introduce tu nombre:
+            <input type="text" />
+            <input type="submit"/>
+        </form>
+        <hr size="1" color="red" width="90%""/>
+        <!-- Tenemos diferentes Controles de FORMULARIOS-->
+        <!--TEXT, CHECKBOX, SUBMIT, FILE, PASSWORD, RADIO-->
+        <!--RESET, HIDDEN, IMAGEN, BUTTON-->
+        <!-- Atributos comunes a todos los controles-->
+        <!--readonly="readonly" EL contenido no se puede modificar-->
+        <!--disabled="disabled" EL contenido esta deshabilitado-->
+        <!--title="texto descriptivo" Texto que sale al poner el cursor sobre el-->
+        <form method="post" action="masUsado.html">
+            Ingrese su nombre:<br/>
+            <input type="text" value="texto1" disabled="disabled"/>
+            <br/>
+            <input type="text" valure="texto2" readonly="readonly"/>
+            <br/>
+            <input type="password" tittle="Ingrese su contraseña"></input>
+            <br/>
+            <input type="radio" name="op1" value="1" title="Opcion 1" disabled>1</input>
+            <input type="radio" name="op2" value="2" title="Opcion 2" readonly>2</input>
+            <hr size="2" color="blue" l width="90%"/>
+            <input type="submit" value="Arriba" name="arriba"/>
+            <input type="submit" value="Izquierda" name="izquierda"/>
+            <input type="submit" value="Derecha" name="enviar"/>
+            <input type="submit" value="Abajo" name="abajo"/>
+            <hr size="2" color="green" width="90%"/>
+            Indique los lenguajes que conoce:<br/>
+            <input type="checkbox" name="lenguaje1" value="html" title="HTML" disabled>HTML</input><br/>
+            <input type="checkbox" name="lenguaje2" value="css" title="CSS" readonly>CSS</input><br/>
+            <input type="checkbox" name="lenguaje3" value="javascript" title="JavaScript">JavaScript</input><br/>
+            <hr size="2" color="purple" width="90%"/>
+            Ingrese su lenguaje favorito:<br/>
+            <input type="radio" name="lenguajeFav" value="html" title="HTML">HTML</input><br/>
+            <input type="radio" name="lenguajeFav" value="css" title="CSS">CSS</input><br/>
+            <input type="radio" name="lenguajeFav" value="javascript" title="JavaScript">JavaScript</input><br/>
+            <input type="radio" name="lenguajeFav" value="php" title="PHP">PHP</input><br/>
+            <input type="radio" name="lenguajeFav" value="python" title="Python">Python</input><br/>
+            <hr size="2" color="orange" width="90%"/>
+            <!-- BOTON IMAGEN-->
+             Guardar imagen:<br/>
+            <input type="image" name="enviar" src="imagenes/Foto.png" width="60" height="60" />
+        </form>
+    </body>
