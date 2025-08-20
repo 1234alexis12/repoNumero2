@@ -49,7 +49,33 @@
             <input type="radio" name="lenguajeFav" value="python" title="Python">Python</input><br/>
             <hr size="2" color="orange" width="90%"/>
             <!-- BOTON IMAGEN-->
-             Guardar imagen:<br/>
+            Guardar imagen:<br/>
             <input type="image" name="enviar" src="imagenes/Foto.png" width="60" height="60" />
+            <hr size="2" color="black" width="90%"/>
+            <!--Boton reset-->          
+            Ingrese  su nombre:<br/>
+            <input type="text" name="nombre" />
+            <br/>
+            Ingrese su password:<br/>
+            <input type="password" name="nombre" />
+            <br/>
+            <input type="reset"/>
+            <input type="reset" value="Borrar"/>
+            <hr size="2" color="brown" width="90%"/>
+            <!--Archivo adjunto-->
+            <form method="post" enctype="multipart/form-data" action="urlpagina">
+                Adjuntar archivo:<br/>
+                <input type="file"/>
+                <br/>
+                <input type="submit" value="Subir archivo"/>
+            </form>
+            <hr size="2" color="pink" width="90%"/>
+            <!--botones -->
+            <form>
+                Ejemplo de boton:<br/>
+                <input type="button" value="cerrar ventana" onclick="window.close();"/>
+                <br/>
+                <input type="button" value="cargar pagina" onclipick="window.location.replace('http://www.google.com');"/>
+            </form>
         </form>
     </body>
