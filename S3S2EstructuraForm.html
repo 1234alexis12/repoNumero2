@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formulario de Contacto</title>
+        <style>
+        </style>
+    </head>
+    <body>
+        <select name="so">
+        <option value="" selected="selected">- Seleccione -</option>
+        <option value="windows">Windows</option>
+        <option value="linux">Linux</option>
+        <option value="macos">MacOS</option>
+        <option value="android">Android</option>
+        <option value="ios">iOS</option>
+        </select>
+        <hr size="2" color="black" width="90%"/>
+    <form method="post" action="PROGRAMACION_WEB/practicaLoAprendido.html">
+    <select name="so2" size="5">
+        <option value="Cent0s" selected="selected">Cent0s</option>
+        <option value="windows">Windows</option>
+        <option value="linux">Linux</option>
+        <option value="macos">MacOS</option>
+        <option value="android">Android</option>
+        <option value="ios">iOS</option>
+    </select>
+    </form>
+
+    <form action="PROGRAMACION_WEB/practicaLoAprendido.html" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+            Nombre: <br/>
+            <input type="text" name="nombre" value="" />
+            <br/>
+            Apellido: <br/>
+            <input type="text" name="apellido" value="" />
+            <br/>
+            DNI <br/>
+            <input type="text" name="dni" value="" size="10" maxlength="9" />
+        </fieldset>
+        <fieldset>
+            <legend>Datos de conexión</legend>
+            Nombre de usuario: <br/>
+            <input type="text" name="nombre" value="" maxlength="10" />
+            <br/>
+            Contraseña: <br/>
+            <input type="password" name="password" value="" maxlength="10"/>
+            <br/>
+            Repite la contraseña: <br/>
+            <input type="password" name="repitePassword" value="" maxlength="10"/>
+            <br/>
+        </fieldset>
+    </form>
+    </body>
+</html>
